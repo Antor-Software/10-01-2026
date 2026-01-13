@@ -3,28 +3,57 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CSS practice</title>
-    <link rel="stylesheet" href="style.css">
-   <style>
-    p{
-        background-color: beige;
-        color: blue;
-        font-size: 25px;
-    }
-   </style>
+    <title>Table</title>
 </head>
 <body>
-
-    <h1 style="background-color: aqua; font-size: 20px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, quis?</h1>
-
-
-    <p>
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos, libero.
-    </p>
-
-
-    <h2>nhbhjnsbcjhsdgfjw</h2>
-    <h2>Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae sapiente ut quidem quis optio doloribus repudiandae debitis harum magnam sunt.</h2>
-
+    <h1>Advance Table</h1>
+ <table border="1">
+   <thead>
+    <tr>
+        <th rowspan="3">Day</th>
+        <th colspan="3">Seminar</th>
+    </tr>
+    <tr>
+        <th colspan="2">Schedule</th>
+        <th rowspan="2">Topic</th>
+    </tr>
+    <tr>
+        <th>Begin</th>
+        <th>End</th>
+    </tr>
+    <tbody>
+        <tr>
+            <td rowspan="2">Monday</td>
+            <td rowspan="2">08:00 a.m.</td>
+            <td rowspan="2">05:00 p.m.</td>
+            <td>Introduce to XML</td>
+        </tr>
+        <tr>
+            <td>Validity DTD and Relax NG</td>
+        </tr>
+        <tr>
+        <td rowspan="3">Tuesday</td>
+        <td>08.00a.m.</td>
+        <td>5.00p.m.</td>
+        <td rowspan="2">Xpath</td>
+        </tr>
+        <tr> 
+        <td>11.00a.m.</td>
+        <td>2.00p.m.</td>
+        </tr>
+        <tr>
+            <td>2.00p.m.</td>
+            <td>5.00p.m.</td>
+            <td>XSL Transmition</td>
+        </tr>
+        <tr>
+            <td>Wednessday</td>
+            <td>8.00a.m.</td>
+            <td>12.00</td>
+            <td>XSL Formating Object</td>
+        </tr>
+    </tbody>
+   </thead>
+   </table>
 </body>
 </html>
